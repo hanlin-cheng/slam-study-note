@@ -45,6 +45,8 @@
 - [cartographer相关参数解析](<robotics/cartographer相关参数解析.md>)
 - [cuVSLAM：CUDA 加速的视觉里程计与建图](<robotics/cuVSLAM.md>)
 - [lightning-lm](<robotics/lightning-lm.md>)
+- [Lightning 3DGS 从传感器到三维地图](<robotics/lightning-3dgs-README.md>)
+- [Lightning 定位流程：从激光雷达与 IMU 到全局位姿](<robotics/lightning_localization_pipeline.md>)
 - [ros2 cost function](<robotics/ros2_cost_function.md>)
 - [turbot建图，导航算法汇总](<robotics/turbot建图导航算法汇总.md>)
 - [ubuntu 18.04系统下安装turtlebot2](<robotics/ubuntu18.04系统下安装turtlebot2.md>)
